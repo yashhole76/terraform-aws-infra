@@ -91,8 +91,8 @@ Terraform · AWS (EC2, VPC, S3, DynamoDB) · Ubuntu 24.04 · nginx · Bash
 
 **1. Clone the repository**
 ```sh
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/yashhole76/terraform-aws-infra.git
+cd terraform-aws-infra
 ```
 
 **2. Generate an SSH key pair**
@@ -162,21 +162,17 @@ terraform destroy
 
 ![ec2](screenshots/03-ec2.png)
 
-**Security group**
-
-![sg](screenshots/04-security-group.png)
-
 **S3 bucket**
 
-![s3](screenshots/05-s3.png)
+![s3](screenshots/04-s3.png)
 
 **DynamoDB table**
 
-![dynamodb](screenshots/06-dynamodb.png)
+![dynamodb](screenshots/05-dynamodb.png)
 
 **Web server response**
 
-![web](screenshots/07-browser.png)
+![web](screenshots/06-browser.png)
 
 ## Security
 
@@ -193,10 +189,6 @@ terraform destroy
 - Add an Application Load Balancer and Auto Scaling
 - Run `terraform fmt` and `validate` in a GitHub Actions pipeline
 
-## Author
-
-**Yash**
-[GitHub](https://github.com/<your-username>) · [LinkedIn](https://www.linkedin.com/in/<your-profile>)
 
 ## Reference
 
