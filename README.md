@@ -20,8 +20,7 @@ Infrastructure as Code project that provisions a web server and its supporting s
 
 ## Architecture
 
-screenshots/Architecture.jpeg
-
+![Architecture](screenshots/Architecture.jpeg)
 
 ## Resources created
 
