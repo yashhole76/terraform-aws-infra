@@ -20,27 +20,8 @@ Infrastructure as Code project that provisions a web server and its supporting s
 
 ## Architecture
 
-```
-                    Internet
-                       │
-              HTTP :80 │ SSH :22
-                       ▼
-        ┌─────────────────────────────┐
-        │   Security Group            │
-        │   (default VPC)             │
-        │   ┌───────────────────────┐ │
-        │   │  EC2  (Ubuntu 24.04)  │ │
-        │   │  nginx via user_data  │ │
-        │   └───────────────────────┘ │
-        └─────────────────────────────┘
+screenshots/Architecture.jpeg
 
-        ┌──────────────────┐   ┌──────────────────┐
-        │  S3 bucket       │   │  DynamoDB table  │
-        │  • versioning    │   │  • on-demand     │
-        │  • AES-256       │   │  • hash key: id  │
-        │  • public blocked│   │                  │
-        └──────────────────┘   └──────────────────┘
-```
 
 ## Resources created
 
